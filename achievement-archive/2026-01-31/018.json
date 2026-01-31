@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Profile Pioneer",
+    "description" : "You've spent significant time reflecting on your identity and achievements. Your exploration of self-awareness sets you apart as a true Profile Pioneer.",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Self-Explorer",
+    "achievementType" : "Reflection",
+    "icon" : "badge_icon_profile_pioneer",
+    "mood" : "calm",
+    "symbolism" : "A mirror surrounded by stars, representing self-reflection and personal growth.",
+    "badgePrompt" : "Unlock your inner explorer by reflecting on your achievements. Shine bright like the stars in your journey!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "018",
+  "behavior" : {
+    "duration" : 415,
+    "clicks" : 35,
+    "scroll" : 104,
+    "pageStats" : {
+      "/profile" : 7,
+      "/recommendations/setup" : 28
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 332,
+        "clicks" : 7,
+        "scroll" : 104,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 83,
+        "clicks" : 28,
+        "scroll" : 104,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Unlock your inner explorer by reflecting on your achievements. Shine bright like the stars in your journey!"
+}

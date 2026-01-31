@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Visionary",
+    "description" : "You've dedicated significant time to planning and engaging with AI recommendations, showcasing your strategic mindset. This achievement recognizes your ability to envision and navigate your journey effectively.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "icon_strategic_visionary.png",
+    "mood" : "focused",
+    "symbolism" : "A pair of intertwined gears representing thoughtfulness and planning.",
+    "badgePrompt" : "Earned by engaging deeply with AI strategies, your vision sets the path for success.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "012",
+  "behavior" : {
+    "duration" : 27337,
+    "clicks" : 503,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 42,
+      "/recommendations/setup" : 160,
+      "/profile" : 121
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1268,
+        "clicks" : 42,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 7148,
+        "clicks" : 121,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Earned by engaging deeply with AI strategies, your vision sets the path for success."
+}

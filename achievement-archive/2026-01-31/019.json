@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Master Planner",
+    "description" : "You've immersed yourself in the intricacies of self-reflection and strategic planning. Your engagement with your profile showcases your commitment to personal growth and decision-making skills.",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Strategist",
+    "achievementType" : "Exploration",
+    "icon" : "A compass intertwined with a brain, symbolizing thoughtful navigation through personal ambitions.",
+    "mood" : "focused",
+    "symbolism" : "The compass represents direction and purpose, while the brain symbolizes intelligence and self-awareness.",
+    "badgePrompt" : "Celebrate your strategic prowess and commitment to self-awareness with this achievement!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "019",
+  "behavior" : {
+    "duration" : 447,
+    "clicks" : 39,
+    "scroll" : 104,
+    "pageStats" : {
+      "/profile" : 11,
+      "/recommendations/setup" : 28
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 364,
+        "clicks" : 11,
+        "scroll" : 104,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 83,
+        "clicks" : 28,
+        "scroll" : 104,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Celebrate your strategic prowess and commitment to self-awareness with this achievement!"
+}

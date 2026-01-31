@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "AI Navigator",
+    "description" : "You've engaged deeply with the AI Recommendation Setup, embarking on a journey of strategic planning. Your dedication to navigating and optimizing your choices is commendable.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "strategist",
+    "achievementType" : "engagement",
+    "icon" : "icon_ai_navigator.png",
+    "mood" : "focused",
+    "symbolism" : "A compass and a lightbulb merging, symbolizing guidance and insight.",
+    "badgePrompt" : "Unlock the strategic potential within using AI's guidance to navigate your gaming journey!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "022",
+  "behavior" : {
+    "duration" : 109,
+    "clicks" : 212,
+    "scroll" : 0,
+    "pageStats" : {
+      "/recommendations/setup" : 209,
+      "/profile" : 3
+    },
+    "sourceStats" : {
+      "/recommendations/setup" : {
+        "duration" : 60,
+        "clicks" : 209,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 49,
+        "clicks" : 3,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Unlock the strategic potential within using AI's guidance to navigate your gaming journey!"
+}

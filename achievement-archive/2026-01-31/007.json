@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Master Planner",
+    "description" : "You have immersed yourself in the art of decision-making, dedicating time to set up personalized recommendations. Your commitment to thoughtful planning positions you as a strategic architect of your journey.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "planner_symbol.png",
+    "mood" : "focused",
+    "symbolism" : "A compass and a blueprint, symbolizing direction and careful preparation.",
+    "badgePrompt" : "You've unlocked the Master Planner achievement for your strategic engagement in recommendations. Keep planning your path!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "007",
+  "behavior" : {
+    "duration" : 26961,
+    "clicks" : 470,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 40,
+      "/recommendations/setup" : 160,
+      "/profile" : 90
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1261,
+        "clicks" : 40,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6779,
+        "clicks" : 90,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "You've unlocked the Master Planner achievement for your strategic engagement in recommendations. Keep planning your path!"
+}

@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "You've dedicated significant time to crafting AI-driven recommendations for your journey. This achievement celebrates your commitment to thoughtful decision-making and planning.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "icon_strategic_planner.png",
+    "mood" : "focused",
+    "symbolism" : "A compass intertwined with gears, symbolizing direction and strategy.",
+    "badgePrompt" : "Celebrate your strategic mindset and planning abilities with this unique badge!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "004",
+  "behavior" : {
+    "duration" : 26842,
+    "clicks" : 454,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 38,
+      "/recommendations/setup" : 160,
+      "/profile" : 76
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1258,
+        "clicks" : 38,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6663,
+        "clicks" : 76,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Celebrate your strategic mindset and planning abilities with this unique badge!"
+}

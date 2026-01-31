@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "You have demonstrated exceptional dedication in planning your journey with AI assistance. This achievement highlights your commitment to thoughtful decision-making and deep engagement with personalized recommendations.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "a stylized compass overlaid with a brain, symbolizing strategic thinking",
+    "mood" : "focused",
+    "symbolism" : "The compass represents guidance and direction in decision-making, while the brain signifies cognitive engagement.",
+    "badgePrompt" : "Achievement unlocked for demonstrating strategic planning with AI recommendations!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "010",
+  "behavior" : {
+    "duration" : 27151,
+    "clicks" : 496,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 42,
+      "/recommendations/setup" : 160,
+      "/profile" : 114
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1268,
+        "clicks" : 42,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6962,
+        "clicks" : 114,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Achievement unlocked for demonstrating strategic planning with AI recommendations!"
+}

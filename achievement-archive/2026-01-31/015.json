@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "AI Navigator",
+    "description" : "You've ventured into the depths of AI recommendations, showcasing your strategic thinking and planning skills. Embrace the journey of discovery as you chart your course.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Exploration",
+    "icon" : "AI compass with a digital map",
+    "mood" : "focused",
+    "symbolism" : "The compass symbolizes guidance and direction, representing the player's ability to navigate complex decisions with AI assistance.",
+    "badgePrompt" : "Unlock your potential as an AI Navigator, guiding your choices with clarity and insight.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "015",
+  "behavior" : {
+    "duration" : 86,
+    "clicks" : 30,
+    "scroll" : 104,
+    "pageStats" : {
+      "/profile" : 2,
+      "/recommendations/setup" : 28
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 3,
+        "clicks" : 2,
+        "scroll" : 104,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 83,
+        "clicks" : 28,
+        "scroll" : 104,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Unlock your potential as an AI Navigator, guiding your choices with clarity and insight."
+}

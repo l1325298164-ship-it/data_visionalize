@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Self-Discovery Champion",
+    "description" : "You have dedicated yourself to deep self-reflection on your journey, mastering your identity and understanding your achievements. Your commitment to exploring your profile has unlocked new levels of personal insight.",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Explorer of Self",
+    "achievementType" : "Reflective",
+    "icon" : "Self_Reflection_Symbol.png",
+    "mood" : "calm",
+    "symbolism" : "A mirror surrounded by a circle of stars, symbolizing self-awareness and the journey of personal growth.",
+    "badgePrompt" : "Embrace the journey of self-discovery and celebrate your identity!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "017",
+  "behavior" : {
+    "duration" : 334,
+    "clicks" : 33,
+    "scroll" : 104,
+    "pageStats" : {
+      "/profile" : 5,
+      "/recommendations/setup" : 28
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 251,
+        "clicks" : 5,
+        "scroll" : 104,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 83,
+        "clicks" : 28,
+        "scroll" : 104,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Embrace the journey of self-discovery and celebrate your identity!"
+}

@@ -1,0 +1,68 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="dynamicBgGradient" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(150, 0.5, 0.5)">
+            <stop offset="0%" stop-color="#FF6B6B" />
+            <stop offset="100%" stop-color="#1a1a1a" />
+        </linearGradient>
+
+        <filter id="metalShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+            <feOffset dx="0" dy="4" result="offsetblur"/>
+            <feComponentTransfer><feFuncA type="linear" slope="0.7"/></feComponentTransfer>
+            <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+
+        <path id="textPathTop" d="M 55, 256 A 201,201 0 0,1 457,256" />
+        <path id="textPathBottom" d="M 110, 385 A 190,190 0 0,0 402, 385" />
+
+        <linearGradient id="brightGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="30%" stop-color="#FFF3A3" />
+            <stop offset="50%" stop-color="#FFD700" />
+            <stop offset="80%" stop-color="#D4AF37" />
+            <stop offset="100%" stop-color="#8B6914" />
+        </linearGradient>
+
+        <linearGradient id="brightSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="30%" stop-color="#E0E0E0" />
+            <stop offset="50%" stop-color="#C0C0C0" />
+            <stop offset="80%" stop-color="#A0A0A0" />
+            <stop offset="100%" stop-color="#707070" />
+        </linearGradient>
+
+        <linearGradient id="pureWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="50%" stop-color="#FCFCFC" />
+            <stop offset="100%" stop-color="#F2F2F2" />
+        </linearGradient>
+    </defs>
+
+    <circle cx="256" cy="256" r="246" fill="none" stroke="url(#brightSilver)" stroke-width="10" filter="url(#metalShadow)" />
+    <circle cx="256" cy="256" r="241" fill="url(#dynamicBgGradient)" />
+    <circle cx="256" cy="256" r="160" fill="none" stroke="url(#brightSilver)" stroke-width="6" filter="url(#metalShadow)" />
+
+    <text font-family="'Georgia', serif" font-weight="900" filter="url(#metalShadow)" style="letter-spacing: 2px;">
+        <textPath href="#textPathTop" startOffset="50%" text-anchor="middle" fill="url(#brightSilver)" dominant-baseline="central">
+            <tspan font-size="28">★</tspan>
+            <tspan font-size="36">&#160;STRATEGIST IN ACTION&#160;</tspan>
+            <tspan font-size="28">★</tspan>
+        </textPath>
+    </text>
+
+    <g filter="url(#metalShadow)">
+        <text font-family="'Arial', sans-serif" font-weight="700" font-size="28" fill="url(#brightSilver)" style="letter-spacing: 3px;">
+            <textPath href="#textPathBottom" startOffset="50%" text-anchor="middle">
+                2026-2027
+            </textPath>
+        </text>
+        <text x="256" y="475" font-size="32" fill="url(#brightSilver)" text-anchor="middle" dominant-baseline="middle">✦</text>
+    </g>
+
+    <g filter="url(#metalShadow)">
+        <circle cx="256" cy="258" r="120" fill="white" fill-opacity="0.15" />
+        <text x="256" y="268" font-size="130" text-anchor="middle" dominant-baseline="middle">
+            🌟
+        </text>
+    </g>
+</svg>

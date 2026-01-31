@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "AI Navigator Explorer",
+    "description" : "You've utilized the AI Recommendation Setup, diving deep into planning with high engagement. Your proactive exploration marks you as a pioneer in the journey of self-discovery.",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Explorer",
+    "achievementType" : "Engagement",
+    "icon" : "ai_navigator_icon.png",
+    "mood" : "focused",
+    "symbolism" : "A compass intertwined with neural network patterns, symbolizing guidance and intelligence in navigating personal achievements.",
+    "badgePrompt" : "Embrace the journey of self-discovery and planning with the AI Navigator Explorer badge!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "023",
+  "behavior" : {
+    "duration" : 137,
+    "clicks" : 213,
+    "scroll" : 0,
+    "pageStats" : {
+      "/recommendations/setup" : 209,
+      "/profile" : 4
+    },
+    "sourceStats" : {
+      "/recommendations/setup" : {
+        "duration" : 60,
+        "clicks" : 209,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 77,
+        "clicks" : 4,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Embrace the journey of self-discovery and planning with the AI Navigator Explorer badge!"
+}

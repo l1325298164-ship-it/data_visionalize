@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "You've delved deep into the AI Recommendation Setup, honing your decision-making skills. This achievement celebrates your commitment to thoughtful planning and engagement with technology.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "an abstract maze representing strategic pathways",
+    "mood" : "focused",
+    "symbolism" : "The maze symbolizes the complexity of choices and the clarity gained through planning.",
+    "badgePrompt" : "Achieve mastery in planning with AI assistance and navigate through your strategic pathways.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "021",
+  "behavior" : {
+    "duration" : 89,
+    "clicks" : 211,
+    "scroll" : 0,
+    "pageStats" : {
+      "/recommendations/setup" : 209,
+      "/profile" : 2
+    },
+    "sourceStats" : {
+      "/recommendations/setup" : {
+        "duration" : 60,
+        "clicks" : 209,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 29,
+        "clicks" : 2,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Achieve mastery in planning with AI assistance and navigate through your strategic pathways."
+}

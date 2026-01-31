@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "Recognize your dedication to deep planning and decision-making with AI assistance. Your focus in refining your recommendations showcases your strategic thinking prowess.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "strategic_planner_icon.png",
+    "mood" : "focused",
+    "symbolism" : "A chess piece, representing strategic thinking, surrounded by gears to symbolize planning and AI assistance.",
+    "badgePrompt" : "You have successfully engaged in high-level planning, demonstrating an exceptional commitment to strategic development and decision-making. Keep pushing your limits!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "001",
+  "behavior" : {
+    "duration" : 26371,
+    "clicks" : 384,
+    "scroll" : 101,
+    "pageStats" : {
+      "/" : 36,
+      "/recommendations/setup" : 103,
+      "/profile" : 65
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1241,
+        "clicks" : 36,
+        "scroll" : 101,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18763,
+        "clicks" : 103,
+        "scroll" : 101,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6367,
+        "clicks" : 65,
+        "scroll" : 101,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "You have successfully engaged in high-level planning, demonstrating an exceptional commitment to strategic development and decision-making. Keep pushing your limits!"
+}

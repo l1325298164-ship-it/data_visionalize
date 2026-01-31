@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Master Planner",
+    "description" : "You’ve embraced the art of strategic thinking and deep decision-making, dedicating time to set up AI recommendations. Your planning skills shine as you navigate through complex choices!",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Strategist",
+    "achievementType" : "Planning",
+    "icon" : "brainstorming",
+    "mood" : "focused",
+    "symbolism" : "A compass surrounded by gears, symbolizing guidance and intricate planning.",
+    "badgePrompt" : "You’ve unlocked the Master Planner achievement! Your strategic prowess leads the way.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "002",
+  "behavior" : {
+    "duration" : 26558,
+    "clicks" : 445,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 36,
+      "/recommendations/setup" : 160,
+      "/profile" : 69
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1241,
+        "clicks" : 36,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6396,
+        "clicks" : 69,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "You’ve unlocked the Master Planner achievement! Your strategic prowess leads the way."
+}

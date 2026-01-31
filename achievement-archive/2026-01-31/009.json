@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "Recognize your commitment to thoughtful decision-making as you delve deep into AI recommendations. Your extensive engagement signifies your dedication to crafting a well-planned approach in your gaming journey.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Exploration",
+    "icon" : "icon_strategic_planner.png",
+    "mood" : "focused",
+    "symbolism" : "A compass intertwined with gears, representing guidance and strategy in the gaming realm.",
+    "badgePrompt" : "Earned by immersing yourself in planning with AI recommendations, showcasing your strategic mindset.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "009",
+  "behavior" : {
+    "duration" : 27072,
+    "clicks" : 494,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 42,
+      "/recommendations/setup" : 160,
+      "/profile" : 112
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1268,
+        "clicks" : 42,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6883,
+        "clicks" : 112,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Earned by immersing yourself in planning with AI recommendations, showcasing your strategic mindset."
+}

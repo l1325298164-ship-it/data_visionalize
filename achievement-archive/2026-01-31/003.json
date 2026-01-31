@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "Awarded for dedicating significant time to AI insights and recommendations. You have embraced deep cognitive engagement and planning to elevate your experience.",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "path_to_icon_image",
+    "mood" : "focused",
+    "symbolism" : "A compass and map, symbolizing guidance and direction in planning.",
+    "badgePrompt" : "This badge represents your commitment to careful planning and strategic thinking through AI recommendations.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "003",
+  "behavior" : {
+    "duration" : 26789,
+    "clicks" : 450,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 38,
+      "/recommendations/setup" : 160,
+      "/profile" : 72
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1253,
+        "clicks" : 38,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6615,
+        "clicks" : 72,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "This badge represents your commitment to careful planning and strategic thinking through AI recommendations."
+}

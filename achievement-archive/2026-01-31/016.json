@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategist in Action",
+    "description" : "You've tapped into the AI's wisdom and meticulously set up your recommendations. Your planning skills are on full display as you navigate complex choices with confidence.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Tactician",
+    "achievementType" : "Engagement",
+    "icon" : "strategist_icon",
+    "mood" : "focused",
+    "symbolism" : "A chess piece (knight) representing strategic thinking and careful planning.",
+    "badgePrompt" : "This badge symbolizes your exceptional ability to strategize and engage with AI assistance.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "016",
+  "behavior" : {
+    "duration" : 217,
+    "clicks" : 32,
+    "scroll" : 104,
+    "pageStats" : {
+      "/profile" : 4,
+      "/recommendations/setup" : 28
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 134,
+        "clicks" : 4,
+        "scroll" : 104,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 83,
+        "clicks" : 28,
+        "scroll" : 104,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "This badge symbolizes your exceptional ability to strategize and engage with AI assistance."
+}

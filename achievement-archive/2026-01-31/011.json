@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "AI Architect",
+    "description" : "You've immersed yourself in the world of AI recommendations, crafting your path with thoughtful planning and engagement. Your commitment to strategy has unlocked new possibilities.",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "strategist",
+    "achievementType" : "engagement",
+    "icon" : "icon_ai_architect.png",
+    "mood" : "focused",
+    "symbolism" : "A blueprint intertwined with digital circuits, representing the fusion of creativity and technology.",
+    "badgePrompt" : "Celebrate your strategic prowess! This badge symbolizes your dedication to mastering AI planning.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "011",
+  "behavior" : {
+    "duration" : 27261,
+    "clicks" : 500,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 42,
+      "/recommendations/setup" : 160,
+      "/profile" : 118
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1268,
+        "clicks" : 42,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 7072,
+        "clicks" : 118,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Celebrate your strategic prowess! This badge symbolizes your dedication to mastering AI planning."
+}

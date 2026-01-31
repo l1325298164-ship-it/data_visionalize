@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Planner",
+    "description" : "Awarded for dedicating significant time to AI-assisted planning, guiding users towards their goals with thoughtful decision-making.",
+    "rarity" : "Rare",
+    "scene" : "life",
+    "role" : "Strategist",
+    "achievementType" : "Engagement",
+    "icon" : "focus_crosshair",
+    "mood" : "focused",
+    "symbolism" : "A compass intertwined with a brain, representing strategic navigation and cognitive engagement.",
+    "badgePrompt" : "Embrace the art of strategy! This badge symbolizes your commitment to thoughtful planning and intelligent choices.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "005",
+  "behavior" : {
+    "duration" : 26871,
+    "clicks" : 457,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 38,
+      "/recommendations/setup" : 160,
+      "/profile" : 79
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1258,
+        "clicks" : 38,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6692,
+        "clicks" : 79,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Embrace the art of strategy! This badge symbolizes your commitment to thoughtful planning and intelligent choices."
+}

@@ -1,0 +1,43 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "AI Adventurer",
+    "description" : "Dive deep into the realm of AI planning, making crucial decisions that shape your journey. This achievement celebrates your engagement with the AI Recommendation Setup, showcasing your commitment to exploring new possibilities.",
+    "rarity" : "Common",
+    "scene" : "game",
+    "role" : "Explorer",
+    "achievementType" : "Engagement",
+    "icon" : "path/to/icon/image.png",
+    "mood" : "focused",
+    "symbolism" : "A compass intertwined with circuits, symbolizing guidance and technological exploration.",
+    "badgePrompt" : "Unlock the power of AI and chart your course in the digital landscape. Embrace the adventurer within!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "020",
+  "behavior" : {
+    "duration" : 61,
+    "clicks" : 210,
+    "scroll" : 0,
+    "pageStats" : {
+      "/recommendations/setup" : 209,
+      "/profile" : 1
+    },
+    "sourceStats" : {
+      "/recommendations/setup" : {
+        "duration" : 60,
+        "clicks" : 209,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 1,
+        "clicks" : 1,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Unlock the power of AI and chart your course in the digital landscape. Embrace the adventurer within!"
+}

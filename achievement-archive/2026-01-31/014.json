@@ -1,0 +1,36 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Self-Discovery Enthusiast",
+    "description" : "You've taken the time to reflect on your achievements and identity. This journey of self-awareness is the first step towards personal growth. Keep exploring your potential!",
+    "rarity" : "Common",
+    "scene" : "life",
+    "role" : "Explorer",
+    "achievementType" : "Reflection",
+    "icon" : "a stylized mirror with a glowing outline",
+    "mood" : "calm",
+    "symbolism" : "The mirror represents self-reflection, while the glow signifies the enlightenment gained through understanding oneself.",
+    "badgePrompt" : "Celebrate your self-discovery journey and embrace your unique identity!",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "014",
+  "behavior" : {
+    "duration" : 90,
+    "clicks" : 49,
+    "scroll" : 0,
+    "pageStats" : {
+      "/profile" : 49
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 90,
+        "clicks" : 49,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Celebrate your self-discovery journey and embrace your unique identity!"
+}

@@ -1,0 +1,50 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Strategic Architect",
+    "description" : "You have embraced the power of AI to shape your future. Your dedication to planning and decision-making has set the foundation for success. Keep building your strategy!",
+    "rarity" : "Rare",
+    "scene" : "game",
+    "role" : "Strategist",
+    "achievementType" : "Planning",
+    "icon" : "a stylized blueprint with a compass in the center, symbolizing strategic planning",
+    "mood" : "focused",
+    "symbolism" : "The blueprint represents thoughtful preparation, while the compass signifies direction and guidance.",
+    "badgePrompt" : "Earned for dedicating time to shaping your strategies and decisions with AI assistance! Embrace your role as a strategic architect.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "006",
+  "behavior" : {
+    "duration" : 26901,
+    "clicks" : 465,
+    "scroll" : 0,
+    "pageStats" : {
+      "/" : 40,
+      "/recommendations/setup" : 160,
+      "/profile" : 85
+    },
+    "sourceStats" : {
+      "/" : {
+        "duration" : 1261,
+        "clicks" : 40,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/recommendations/setup" : {
+        "duration" : 18921,
+        "clicks" : 160,
+        "scroll" : 0,
+        "pageStats" : null
+      },
+      "/profile" : {
+        "duration" : 6719,
+        "clicks" : 85,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Earned for dedicating time to shaping your strategies and decisions with AI assistance! Embrace your role as a strategic architect."
+}

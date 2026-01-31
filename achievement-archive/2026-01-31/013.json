@@ -1,0 +1,36 @@
+{
+  "date" : "2026-01-31",
+  "aiResult" : {
+    "title" : "Profile Pioneer",
+    "description" : "You took the first step in shaping your identity. Embrace self-reflection and continue your journey!",
+    "rarity" : "Common",
+    "scene" : "life",
+    "role" : "Explorer",
+    "achievementType" : "Engagement",
+    "icon" : "profile_icon",
+    "mood" : "calm",
+    "symbolism" : "A mirror reflecting a path, symbolizing self-discovery and the journey ahead.",
+    "badgePrompt" : "Celebrate your first step towards self-awareness! Discover more about yourself.",
+    "color" : null,
+    "extColor" : null,
+    "imageUrl" : null
+  },
+  "id" : "013",
+  "behavior" : {
+    "duration" : 5,
+    "clicks" : 1,
+    "scroll" : 0,
+    "pageStats" : {
+      "/profile" : 1
+    },
+    "sourceStats" : {
+      "/profile" : {
+        "duration" : 5,
+        "clicks" : 1,
+        "scroll" : 0,
+        "pageStats" : null
+      }
+    }
+  },
+  "badgePrompt" : "Celebrate your first step towards self-awareness! Discover more about yourself."
+}
